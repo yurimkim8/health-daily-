@@ -1,5 +1,27 @@
 [
   {
+    "id": "848536cee01f8da5336a",
+    "category": "뉴스",
+    "title": "건강한 일터의 시작은 예방… 근로자 건강 지키는 ‘제주근로자건강센터’ - 제민일보",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RYkwybGVPYWtkOWY3ZzNPakYyTVdiTm5xSldaY0dEN3BQc0EtWm0xc1VhMUhvazJPNmZPUWxXWWZPN20xcG9XZG1iaDgzMDRUa1JmYkJVa0tLd0lQdVpPdzhadHJQSkE?oc=5",
+    "date": "2026-11-29",
+    "summary": "건강한 일터의 시작은 예방… 근로자 건강 지키는 ‘제주근로자건강센터’ 제민일보",
+    "source": "제민일보",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "a4a6e67f8031d38a1c05",
+    "category": "지원사업",
+    "title": "한국산업안전보건지도사협회 제3회 산업안전보건지도사의 날 기념식 - 안전정보",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IMVpTczQ0TFNSUU5mSGdpR2UyRnZCcFpSdThPRU55WXd0RFlEaDUxbkJCUDhFWS1palFSZmhoS0hDc2tRd2ViMFYzYXNlaFg3TkhGUlQ5NUMxNHJmclh4bUVoNkhKNjdq?oc=5",
+    "date": "2026-11-28",
+    "summary": "한국산업안전보건지도사협회 제3회 산업안전보건지도사의 날 기념식 안전정보",
+    "source": "안전정보",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "일반"
+  },
+  {
     "id": "c885108210bb67dd4f69",
     "category": "뉴스",
     "title": "2026년 산업안전보건행동의 달 동안에는 다양하고 실질적인 활동들이 많이 개최될 예정입니다. - Vietnam.vn",
@@ -64,6 +86,17 @@
     "source": "안전정보",
     "collected_at": "2026-11-29T08:29:16.479149+09:00",
     "priority": "일반"
+  },
+  {
+    "id": "7e09297062eb01a7e3b5",
+    "category": "뉴스",
+    "title": "대한산업보건협회, ‘2026 제18회 산업보건학술제’ 개최 - 안전정보",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UOFRPR19EMno5VkRXS0VrUWRTN2xMLTQwM1dVc1FROW1fZFpnYi05emVOSVJLaXF1Q0FlNWM1SGJHNjlaZjlZZzNvNlRSN0J0a1hvYWJiREtUanZmaTlMaU5ndGRfRDVI?oc=5",
+    "date": "2026-11-27",
+    "summary": "대한산업보건협회, ‘2026 제18회 산업보건학술제’ 개최 안전정보",
+    "source": "안전정보",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "참고"
   },
   {
     "id": "38c94349a6d84b1183a9",
@@ -240,6 +273,39 @@
     "source": "안전신문",
     "collected_at": "2026-11-26T08:39:15.437850+09:00",
     "priority": "참고"
+  },
+  {
+    "id": "7ac5bdca3b9a3aafcf15",
+    "category": "뉴스",
+    "title": "김포근로자건강센터 개소…안전보건公, 취약 노동자 건강 서비스 - 에너지신문",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SQXdYVmt4eVN4bmRDR2ZYUm82X3hOUDRReE0xTXkyOE9nWURBU2VvWjc1eHJBVEY0Q1Bady15RDV3NjVBS1hqc2F1c3lWSjRYa2llYUlqRXJxQVVHMW5zYnhXR2h3N0FRNm1JMGw0X2R4dw?oc=5",
+    "date": "2026-11-24",
+    "summary": "김포근로자건강센터 개소…안전보건公, 취약 노동자 건강 서비스 에너지신문",
+    "source": "에너지신문",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "c5a24b7a461773f6830a",
+    "category": "화학물질 규제",
+    "title": "안전보건공단, 김포지역 노동자 건강관리 사각지대 해소 - 국토일보",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmNFRlbExoTFlpLUxFSlNMLWhxWEgyUWZxcWlHelpOVTJIRjFRcW1JbnV0UXFyNG9TbWxmTVZ2VGdxSUQ1S0dPNTVxaDhEbjJtWDVBY3BQT2ROVnEwNENzUEtPZw?oc=5",
+    "date": "2026-11-24",
+    "summary": "안전보건공단, 김포지역 노동자 건강관리 사각지대 해소 국토일보",
+    "source": "국토일보",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "c51ef6b24c333fbe1c81",
+    "category": "화학물질 규제",
+    "title": "안전보건공단, 김포근로자건강센터 신설…50인 미만·특고 무료 건강관리 - 비욘드포스트",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTi1Bcm9BNjZQWTRBSkJ2clEwZjZpR2tpZ29kQ082TU9saTduc2hnaklHZTV2MW9uaWR4Sjh1cEo3VHdORFBXd3lmZVo4dkVETlVqM2g1S20zWkJwbVdyUTdzbjk4QlkzeEViM2dIdEpmZ01vcWtDVEthcEE?oc=5",
+    "date": "2026-11-24",
+    "summary": "안전보건공단, 김포근로자건강센터 신설…50인 미만·특고 무료 건강관리 비욘드포스트",
+    "source": "비욘드포스트",
+    "collected_at": "2026-11-30T08:33:01.705058+09:00",
+    "priority": "일반"
   },
   {
     "id": "4580daf9d830690ffbaf",
