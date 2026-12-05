@@ -1,5 +1,27 @@
 [
   {
+    "id": "5813974dd261f61e01a6",
+    "category": "재해·직업병 사례",
+    "title": "부산백병원 부산울산직업병안심센터, 간질성폐질환 심포지엄 개최 - MEDI:GATE NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FY0U3eG85MGQwbTFtT0NhSVJ3bTRpU0E3SmpQeEh4Z1RfcWkydlpZMW1mNjlUNzFnVXdMMHZIQ1NqcDI2VDQxOHNQVjF6d0tjOF9CMWVDMA?oc=5",
+    "date": "2026-12-06",
+    "summary": "부산백병원 부산울산직업병안심센터, 간질성폐질환 심포지엄 개최 MEDI:GATE NEWS",
+    "source": "MEDI:GATE NEWS",
+    "collected_at": "2026-12-06T08:32:14.837706+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "7f9271f02f6ef8f74eac",
+    "category": "지원사업",
+    "title": "2027년 고용노동부 예산 39조 1,401억원 확정…소규모 사업장 산재예방 사업 확대·신설 - 세이프티퍼스트닷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZX2RaMXppWXFtVW5abTEwTWl4dFpTMXBWa25GbGtJWGNrUVFhdmlNcVAwcWMtb09YZ05qeWpkM05mSXBicEZMVEF4V0xoMXYtUmNmZGhQLWI2WC02djZ3a1ltMTdwaWZNeXNhc3pyNA?oc=5",
+    "date": "2026-12-05",
+    "summary": "2027년 고용노동부 예산 39조 1,401억원 확정…소규모 사업장 산재예방 사업 확대·신설 세이프티퍼스트닷뉴스",
+    "source": "세이프티퍼스트닷뉴스",
+    "collected_at": "2026-12-06T08:32:14.837706+09:00",
+    "priority": "참고"
+  },
+  {
     "id": "2d1ef4506b8cb99c8347",
     "category": "공지·지침",
     "title": "“AI가 대신 일해도 검증·책임은 사람 몫”…대한산업보건협회, 제18회 산업보건학술제 개최 - 세이프티퍼스트닷뉴스",
@@ -20,6 +42,28 @@
     "source": "세이프티퍼스트닷뉴스",
     "collected_at": "2026-12-05T08:45:30.449382+09:00",
     "priority": "참고"
+  },
+  {
+    "id": "a95537e442f9c824c3a1",
+    "category": "화학물질 규제",
+    "title": "유해화학물질 취급시설 기준 해설서 마련 - 의학신문",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pN1ZVeTBodlVWNi1aemhPLTkwbURrN2EwMTRoQmV1VkFFWTk2c3k2NW5lTDRmdXFPR2FRQ0cwNnN6ZlZtZXVRSEhzNVotRWhldGVJemkyVU5iLVdMaWpjc3d0VDlIazZtVWc?oc=5",
+    "date": "2026-12-04",
+    "summary": "유해화학물질 취급시설 기준 해설서 마련 의학신문",
+    "source": "의학신문",
+    "collected_at": "2026-12-06T08:32:14.837706+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "e08f6e02215b01b7507d",
+    "category": "지원사업",
+    "title": "포항시, 산업안전보건 우수기업 2곳 선정 `작업환경 개선비 1천만 원` 지원 - CBN뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yQThfaHdjOU1sRlEwZXZIZUkyY0VQeGQ2UU9pTUVmeWU3WXhTUXVJZXNrZmxPZEFyTWFKR25xaEJTRUllNGdiVHIzVFNSbnR1ZTNz?oc=5",
+    "date": "2026-12-04",
+    "summary": "포항시, 산업안전보건 우수기업 2곳 선정 `작업환경 개선비 1천만 원` 지원 CBN뉴스",
+    "source": "CBN뉴스",
+    "collected_at": "2026-12-06T08:32:14.837706+09:00",
+    "priority": "일반"
   },
   {
     "id": "8acabad6c8849f6cac8f",
@@ -207,6 +251,17 @@
     "source": "서울Pn",
     "collected_at": "2026-12-04T09:40:49.864464+09:00",
     "priority": "일반"
+  },
+  {
+    "id": "b684fc9807c383f051fc",
+    "category": "뉴스",
+    "title": "삼성SDS, 근로자 건강증진 우수사업장 선정 - 세계일보",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d1E4OGgxLThndE5GUXZoOTNzQ3YxQkRWckdQOF9CM3daNWRqelVpWXhXSjhMV21tZmVkcUVoRmVsa1FLa01CRXY3bWFWSlYyT182MFhQemfSAVRBVV95cUxQZldabkpBa0xDVzdnXzkyZEZUbEtwR3F1ZlUzc2dkc3NfZDZkamJjdEVBZFNHTER2YnFLbmxhQW1qODV0TlpDcFpya1pkMHZYTzBIQVo?oc=5",
+    "date": "2026-12-01",
+    "summary": "삼성SDS, 근로자 건강증진 우수사업장 선정 세계일보",
+    "source": "세계일보",
+    "collected_at": "2026-12-06T08:32:14.837706+09:00",
+    "priority": "참고"
   },
   {
     "id": "392e5047e7a78630a6a6",
