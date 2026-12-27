@@ -1,5 +1,27 @@
 [
   {
+    "id": "0c0a69b0230c96e87f4d",
+    "category": "뉴스",
+    "title": "호치민시 근로자들의 정기 건강검진을 지원합니다. - Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3dCYWgzUU5IQ1dfM1ZUMldfQUNQcC1CQk9abFlIRmtQdE5oaWtURGlZMXVFbkVNSjlJdjdjd2g4ZGliOE1oQjV4emRXSHNFLWFoQTh6bzJKQm1BaHloZUFqUkpGOEFpUFFrVWxjOVIyWk9pR2FsclJ2WWd4YkdPUkxTYmZXX09o?oc=5",
+    "date": "2026-12-26",
+    "summary": "호치민시 근로자들의 정기 건강검진을 지원합니다. Vietnam.vn",
+    "source": "Vietnam.vn",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "c3aa10835568728154ae",
+    "category": "지원사업",
+    "title": "부산항만공사, ‘안전보건 상생협력사업’ 2년 연속 우수기업 선정 - 부산경제",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TMGNYNzlQMGthM0NmMVZNUXd6cEYzbGhGa0IzMTFTeU5jTWhaaXlNSmNrOFVMU1dJSDF6bGhzWnFPUzhtdEg4YmhMOV94SVE5V1NyMHMweEdTcllVWVd2YU95YVkwX0tWSlE?oc=5",
+    "date": "2026-12-25",
+    "summary": "부산항만공사, ‘안전보건 상생협력사업’ 2년 연속 우수기업 선정 부산경제",
+    "source": "부산경제",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "참고"
+  },
+  {
     "id": "f9aa9ff8202eee1c4548",
     "category": "지원사업",
     "title": "[정부지원사업] 고용노동부, 건설업 안전보건 상생협력사업 공고… 내년 1월 6일까지 신청 - CEO Economy",
@@ -42,6 +64,39 @@
     "source": "의약일보",
     "collected_at": "2026-12-25T11:51:21.045847+09:00",
     "priority": "일반"
+  },
+  {
+    "id": "92f54594d9dac3c1eeaf",
+    "category": "화학물질 규제",
+    "title": "안양시, 관내 유해화학물질 취급 사업장 18곳 안전관리 전수조사 실시 - 뉴스미터",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15RlBxYmc2SGRNVXZ3VmJaT3JPaWlvX2xEenpJRjl1Zy1xalV1TURRdEVob1MzQ2ZZS2lKMEI2M3BDN19nVUV3dXV4WjdRT1h5?oc=5",
+    "date": "2026-12-24",
+    "summary": "안양시, 관내 유해화학물질 취급 사업장 18곳 안전관리 전수조사 실시 뉴스미터",
+    "source": "뉴스미터",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "9b6b19f4f475b0ae4a49",
+    "category": "지원사업",
+    "title": "부산항만공사, 안전보건 상생협력사업 우수기업 2년 연속 선정 - 부산일보",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFdFMjRWeVFzZmlDZHUxd3NubXFnZmlwUFpndGNZdDE4REFadzhmUURvT3duUUliZTVJVWtmNUluM2ljTFUzekdMUUY4Q3cxbW52b1BnZXI0bml1NzNGN3pIVm9hal9WaWNmWEY5eDJIM0I3WURna3doeXQ1WlhxOUtLdThmUQ?oc=5",
+    "date": "2026-12-24",
+    "summary": "부산항만공사, 안전보건 상생협력사업 우수기업 2년 연속 선정 부산일보",
+    "source": "부산일보",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "4b8175582d97409f860c",
+    "category": "지원사업",
+    "title": "BPA, 안전보건 상생협력사업 우수기업 선정 - 한국해운신문",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ME5acHBoSU1aVEZ0MjRJVHhLMUNNRlpMd2hXdmtYOGNsbUl2TWs5amtReElkTkFGcEhyTzQ4RWgwX1QzcUpWRDNUVXNqMGloOWZvUDZIX1d6Q1FvSzFyZHRONnZnRUx4Q0hXcUhDTVFNSEU?oc=5",
+    "date": "2026-12-24",
+    "summary": "BPA, 안전보건 상생협력사업 우수기업 선정 한국해운신문",
+    "source": "한국해운신문",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "참고"
   },
   {
     "id": "47324fc439f4328a4ca6",
@@ -143,6 +198,28 @@
     "priority": "참고"
   },
   {
+    "id": "4dcbf426aec5ed547dcb",
+    "category": "화학물질 규제",
+    "title": "서경대·경북 환경보건센터, 화학물질 관리·미세플라스틱 대응 논의 - 중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdGVwcTNPYlZHMmllWWpER0lnZkc2RjhyWEMxWGpWUTR6V1Q1OVNVTFFteWhkN2gxOU1WOVFBX3BrbHl0Mi1LX09GVVNlUHZjSmFjdDJn?oc=5",
+    "date": "2026-12-23",
+    "summary": "서경대·경북 환경보건센터, 화학물질 관리·미세플라스틱 대응 논의 중앙일보",
+    "source": "중앙일보",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "9d658a230dddd35b2e4e",
+    "category": "화학물질 규제",
+    "title": "세종시교육청, ‘산업재해 제로’ 현장 안착에 총력 - 충청뉴스",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQmlYVVZQMXpZQ1pFblBzdG1pNHU2UVh6Q1lIYXFYYnI0Ym13TmVFTXUxbjhmdEl4aXZYQmdzQ2w5WUFGMzVodFEtNmZvZ1JvVG96WXM0QlUtSmtYb0hpN1Vad09tSHJYLUdabTFTcFNLclp6TlVtOEZBSno1QUsyeHdQSEJidWNoN1lkb2N3aDM0VDQ?oc=5",
+    "date": "2026-12-23",
+    "summary": "세종시교육청, ‘산업재해 제로’ 현장 안착에 총력 충청뉴스",
+    "source": "충청뉴스",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "일반"
+  },
+  {
     "id": "a9da242f8b6a9266c67c",
     "category": "화학물질 규제",
     "title": "경기도, 평택 화학물질 유출사고에 31개 시군 긴급 대응체계 점검 - 안전신문",
@@ -229,6 +306,17 @@
     "source": "충청뉴스",
     "collected_at": "2026-12-23T08:24:40.627960+09:00",
     "priority": "일반"
+  },
+  {
+    "id": "22c4989fb5194485c6f1",
+    "category": "지원사업",
+    "title": "중대재해 사고백서 2026 발간…B호텔 화재·도서관 붕괴 등 7개 사례 심층 분석 - 세이프티퍼스트닷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50SHFaU3dDZ08xRGdyRGMzWWtTNzNjbmVfUElZaDZIY1ltWUFGQVN4S05tZmJDMVVBMVdlWEJneXZkYl9TOG9rcS05UEQycGNsdUM5S3VwLXhYWEVFVm4xcy12STNJSmJlUmZMZkpRTQ?oc=5",
+    "date": "2026-12-22",
+    "summary": "중대재해 사고백서 2026 발간…B호텔 화재·도서관 붕괴 등 7개 사례 심층 분석 세이프티퍼스트닷뉴스",
+    "source": "세이프티퍼스트닷뉴스",
+    "collected_at": "2026-12-27T11:08:21.272784+09:00",
+    "priority": "중요"
   },
   {
     "id": "0a7819e65ddb70ee5932",
