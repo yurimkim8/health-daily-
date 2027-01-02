@@ -1,5 +1,60 @@
 [
   {
+    "id": "4c2ff958e9b718ad0c03",
+    "category": "법령·입법예고",
+    "title": "고용노동부, 2027년 평균 산재보험료율 1.47% 동결 - 오늘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9KblZwQzlJTlJCYjNtOXdIam1FdDFlbEIwQVpTVXJ4WlJHZlF6SGdzT2dVVVV3NTJ6RXEyM21LNHU3VzNO?oc=5",
+    "date": "2027-01-02",
+    "summary": "고용노동부, 2027년 평균 산재보험료율 1.47% 동결 오늘뉴스",
+    "source": "오늘뉴스",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "42175235ca2cc5c86793",
+    "category": "지원사업",
+    "title": "대·중소기업 안전보건 상생협력사업 1월 6일 마감, 협력사 지원은 모기업이 신청 - 한국공공정책신문",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hTVJnUEgwSDlxaTRZUUtkdnBmaWs0QVM1ckZCZTRLSWNpMDhNbzhrSW1oQzZYUGZuUjFYdGhhTnFGbjFLMjVCczV3?oc=5",
+    "date": "2027-01-02",
+    "summary": "대·중소기업 안전보건 상생협력사업 1월 6일 마감, 협력사 지원은 모기업이 신청 한국공공정책신문",
+    "source": "한국공공정책신문",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "c024a17131be074ee134",
+    "category": "지원사업",
+    "title": "건설업 안전보건 상생협력사업 1월 6일 마감, 협력업체 1곳당 최대 2,000만원 - 유스연합",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RUEwyZDc3d1JXbmVyMmY1T18xekxJRjNVQ0dUSk1STWtxTFlYeUJJNXJmSDlSUno1RkFxNzcwVkVMX05qdEVPbU1LVENpTE9XRzN3?oc=5",
+    "date": "2027-01-02",
+    "summary": "건설업 안전보건 상생협력사업 1월 6일 마감, 협력업체 1곳당 최대 2,000만원 유스연합",
+    "source": "유스연합",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "참고"
+  },
+  {
+    "id": "172673dee4c68b447e6f",
+    "category": "채용",
+    "title": "한보총, 2026 산업안전보건 10대 뉴스 선정…1위에 위험성평가 미실시 과태료 근거 마련 - 비욘드포스트",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xLVdJZDBuMUxkQUVtdkFLdkxKcFV6WnNMZ3NjbmRaTGtUd2xtWkdVemlsRzFNNHB5YWZueDlzQ2Nya3dKRFlTNWlaeGFBWlZ4TzBDS1ZvSkNCbF9IVlhLaE82OGNIZ3o4WFdBYVY4Z095SXpJTGl6MUMxb2Y?oc=5",
+    "date": "2027-01-01",
+    "summary": "한보총, 2026 산업안전보건 10대 뉴스 선정…1위에 위험성평가 미실시 과태료 근거 마련 비욘드포스트",
+    "source": "비욘드포스트",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "81ec865c719efc48e92d",
+    "category": "화학물질 규제",
+    "title": "서경대 환경보건센터, 화학물질 관리 정책·미세플라스틱 대응 논의 - 뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aTnozRVd6ZDBLOXp2S3g5dG90NGRsNkVMYlQxckhFNFVJZ0gxWlVWUHZtMm52SE1ndWRTM19nTFpZY3lDU3M0bklhbzRROFE2ZDF4dVpxMzFhYjZlaDllaNIBeEFVX3lxTE1aTGRsemtBNzdOY3B5Y2ZVR1c5Y01tZzdtOHJzeC1uYXpKdjBUMmFxc3VYNGVHSWlNT3NfeEkzdWVKNXBla3pIQVZVdXo2RTFhOF8xLWtFRUF6VmRsSUhyaC1vOUxsVjU2WHRRcWFwcnZCd21BUmVPTQ?oc=5",
+    "date": "2026-12-31",
+    "summary": "서경대 환경보건센터, 화학물질 관리 정책·미세플라스틱 대응 논의 뉴시스",
+    "source": "뉴시스",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
+  },
+  {
     "id": "6ac47153b99161ddc3b8",
     "category": "화학물질 규제",
     "title": "화성특례시, ‘중대재해 제로(Zero)화’ 총력... 2026년 하반기 안전보건 의무이행 점검 완료 - 화성저널",
@@ -19,6 +74,17 @@
     "summary": "고용노동부, 2027년 업종별 평균 산재보험료율(1.47%) 동결 매일타임즈",
     "source": "매일타임즈",
     "collected_at": "2026-12-31T12:16:08.050748+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "64617713d33a4b5b8b0b",
+    "category": "화학물질 규제",
+    "title": "충남 예산 화학물질 제조공장 폭발·화재, 협력업체 노동자 1명 사망 - CEO저널",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QRVRmaWxkQU5hSWFKaWpldExISU5wU3p2S1FZYWVuRUM0dnpSWldvcUVYU2RfQmdoeXhlamtGN2M3LVV2VlZmZmsteldGOE9kM1c1NUNYWUlmOGJXaHVVcElSdGF0aW_SAWtBVV95cUxOMi00bkduR3IzT1RYa2VJUUljLXRHXy1mWGxIbW5oWEI2MUVsM3J5cFVFTzh4Uld0ZnRQSzlObFVTRU5WS0xkWUpVQWhJQUY0RUVXT094Y1pFaXlQbDV6bHNEN2xnRkxoaFRDOA?oc=5",
+    "date": "2026-12-30",
+    "summary": "충남 예산 화학물질 제조공장 폭발·화재, 협력업체 노동자 1명 사망 CEO저널",
+    "source": "CEO저널",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
     "priority": "일반"
   },
   {
@@ -185,6 +251,39 @@
     "source": "www.skedaily.com",
     "collected_at": "2026-12-29T13:31:27.975029+09:00",
     "priority": "참고"
+  },
+  {
+    "id": "5e1b938499de7f29c958",
+    "category": "뉴스",
+    "title": "김포시, 현장 중심 안전보건관리 강화. 산업재해 예방 총력 - 경기in",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8tZVNnck9nTDRmM1hyR1owSEFCWE1kQnByazA4Nktra1QtbWh0OTB5MzUyRVRjTXNhLXdIQjFZM3lLdjQ?oc=5",
+    "date": "2026-12-28",
+    "summary": "김포시, 현장 중심 안전보건관리 강화. 산업재해 예방 총력 경기in",
+    "source": "경기in",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "b00d15aaf2cf75705fe7",
+    "category": "화학물질 규제",
+    "title": "영산강유역환경청, 유해화학물질 취급사업장 맞춤형 점검으로 안전관리 강화 - 뉴스라운드",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80XzljbWdBZHJLZVBjOXJ3TldXZWktYkFrUU1PZTAxUFduTDV3SlEzX3JRVml3dkMteXdVSWhoMnpEQ0o4UWktUTJ5eTc1VnlQZ0E3dHZQWDhvQmc5d2h6dXIxeDRhajl3Uzd3QdIBcEFVX3lxTE9sNXVtb3VVbGktVlpVMnRfS2pOZ09NamMzS2hOUXVjcWowU3F2V0lpUmZjMkFNX0xvQUlKN3pDSldXNkVmUU9UTS1IU0JqSmNXS0lxNXVwZlpwaTJNNWdRaFE2eXUyRzVOTWw2Wng3VTA?oc=5",
+    "date": "2026-12-28",
+    "summary": "영산강유역환경청, 유해화학물질 취급사업장 맞춤형 점검으로 안전관리 강화 뉴스라운드",
+    "source": "뉴스라운드",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
+  },
+  {
+    "id": "128493c469737512b66d",
+    "category": "화학물질 규제",
+    "title": "기후부, 기업 화학물질 관리수준 자율 진단 지원 - 인사이트에너지뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IVk9aUXNKQms0dVdicVc4bGRtRzFNZXEwTFhMQXVMaThqTVYwaUVYT1Bmd3lRM2NsT19YbDVOd0x1a1NvNnVZd0Y2SEFQYUVOdXM4dUVBUFQyaHZPMTA0ZjdXNUNzdzDSAWtBVV95cUxPRXBHZkNVdGNlaW9pZFZ0eEt6ZmhhTGtpY1VxYVM5NWp6XzUzaHczY0JzeVhQeGw4MGZFNVllUFBOTGdkTzM5LUh1dm1vRDVydGVfWlZNcmpIeldWY0IwMWxCU1NDYmVIM0ZXOA?oc=5",
+    "date": "2026-12-28",
+    "summary": "기후부, 기업 화학물질 관리수준 자율 진단 지원 인사이트에너지뉴스",
+    "source": "인사이트에너지뉴스",
+    "collected_at": "2027-01-02T12:00:06.127511+09:00",
+    "priority": "일반"
   },
   {
     "id": "4d053ccd36f402352aca",
